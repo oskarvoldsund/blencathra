@@ -149,6 +149,7 @@ section{padding:96px 0}
 .room-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:24px}
 .room{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
 .room:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.room[hidden]{display:none}
 .room button.photo{all:unset;cursor:zoom-in;display:block;position:relative}
 .room img{width:100%;aspect-ratio:292/220;object-fit:cover}
 .room .tag{position:absolute;top:12px;left:12px;background:rgba(255,253,248,.94);font-size:.74rem;font-weight:600;padding:5px 10px;border-radius:999px;letter-spacing:.02em}
